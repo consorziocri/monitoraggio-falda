@@ -10,7 +10,7 @@
             --success-color: #16a34a;
             --warning-color: #ca8a04;
             --danger-color: #dc2626;
-            --bg-color: #f1f5f9; /* Sfondo generale della pagina */
+            --bg-color: #e0f2fe; /* Sfondo celeste chiaro */
             --card-bg: #ffffff;
             --text-main: #0f172a;
             --text-muted: #475569;
@@ -40,9 +40,9 @@
             background: var(--card-bg);
             padding: 28px 32px;
             border-radius: 16px;
-            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.1), 0 8px 10px -6px rgba(2, 132, 199, 0.05);
+            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.15), 0 8px 10px -6px rgba(2, 132, 199, 0.1);
             margin-bottom: 24px;
-            border: 1px solid rgba(2, 132, 199, 0.15);
+            border: 1px solid rgba(2, 132, 199, 0.2);
         }
 
         .logo-container img {
@@ -51,7 +51,7 @@
         }
 
         .title-container h1 {
-            font-size: 2rem; /* Titolo ingrandito */
+            font-size: 2rem; /* Titolo notevolmente ingrandito */
             font-weight: 800;
             margin: 0 0 8px 0;
             color: #0369a1;
@@ -65,9 +65,9 @@
             font-weight: 600;
         }
 
-        /* Card Principale Allerta - Con sfondo celeste chiaro dedicato */
+        /* Card Principale Allerta */
         .alert-card {
-            background-color: #e0f2fe; /* Sfondo celeste chiaro per evidenziare il riquadro */
+            background: var(--card-bg);
             border-radius: 16px;
             padding: 32px;
             box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.15), 0 8px 10px -6px rgba(2, 132, 199, 0.1);
@@ -75,7 +75,7 @@
             text-align: center;
             border-top: 8px solid var(--border-color);
             transition: all 0.3s ease;
-            border: 1px solid #7dd3fc;
+            border: 1px solid rgba(2, 132, 199, 0.2);
             border-top-width: 8px;
         }
 
@@ -104,7 +104,7 @@
             font-size: 1rem;
             color: var(--text-muted);
             margin-top: 20px;
-            border-top: 1px solid #bae6fd;
+            border-top: 1px solid var(--border-color);
             padding-top: 16px;
             display: flex;
             justify-content: center;
@@ -117,9 +117,9 @@
             background: var(--card-bg);
             border-radius: 16px;
             padding: 28px;
-            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.1), 0 8px 10px -6px rgba(2, 132, 199, 0.05);
+            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.15), 0 8px 10px -6px rgba(2, 132, 199, 0.1);
             overflow-x: auto;
-            border: 1px solid rgba(2, 132, 199, 0.15);
+            border: 1px solid rgba(2, 132, 199, 0.2);
         }
 
         .table-container h3 {
@@ -182,7 +182,7 @@
         </div>
     </header>
 
-    <!-- Riquadro Centrale Allerta (con sfondo celeste chiaro) -->
+    <!-- Riquadro Centrale Allerta -->
     <div id="alertCard" class="alert-card normal">
         <h2>DISTANZA DAL PIANO SABBIA<br><span style="font-size: 0.9rem; font-weight: normal; text-transform: none; color: var(--text-muted);">(Sensore Idrostatico)</span></h2>
         <div id="valoreDelta" class="main-value">-- cm</div>
