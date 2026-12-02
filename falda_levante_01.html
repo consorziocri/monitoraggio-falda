@@ -10,11 +10,11 @@
             --success-color: #16a34a;
             --warning-color: #ca8a04;
             --danger-color: #dc2626;
-            --bg-color: #f8fafc;
+            --bg-color: #f1f5f9; /* Sfondo generale della pagina */
             --card-bg: #ffffff;
-            --text-main: #1e293b;
-            --text-muted: #64748b;
-            --border-color: #e2e8f0;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-color: #cbd5e1;
         }
 
         body {
@@ -22,54 +22,61 @@
             background-color: var(--bg-color);
             color: var(--text-main);
             margin: 0;
-            padding: 20px;
+            padding: 25px 15px;
             display: flex;
             justify-content: center;
         }
 
         .container {
             width: 100%;
-            max-width: 950px;
+            max-width: 980px;
         }
 
+        /* Intestazione principale */
         header {
             display: flex;
             align-items: center;
             justify-content: space-between;
             background: var(--card-bg);
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            margin-bottom: 20px;
+            padding: 28px 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.1), 0 8px 10px -6px rgba(2, 132, 199, 0.05);
+            margin-bottom: 24px;
+            border: 1px solid rgba(2, 132, 199, 0.15);
         }
 
         .logo-container img {
-            max-height: 120px;
+            max-height: 90px;
             width: auto;
         }
 
         .title-container h1 {
-            font-size: 1.25rem;
-            margin: 0 0 5px 0;
-            color: var(--text-main);
+            font-size: 2rem; /* Titolo ingrandito */
+            font-weight: 800;
+            margin: 0 0 8px 0;
+            color: #0369a1;
+            letter-spacing: -0.02em;
         }
 
         .title-container p {
-            font-size: 0.875rem;
+            font-size: 1.05rem;
             margin: 0;
             color: var(--text-muted);
+            font-weight: 600;
         }
 
-        /* Card Principale Allerta */
+        /* Card Principale Allerta - Con sfondo celeste chiaro dedicato */
         .alert-card {
-            background: var(--card-bg);
-            border-radius: 12px;
-            padding: 25px;
-            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
-            margin-bottom: 20px;
+            background-color: #e0f2fe; /* Sfondo celeste chiaro per evidenziare il riquadro */
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.15), 0 8px 10px -6px rgba(2, 132, 199, 0.1);
+            margin-bottom: 24px;
             text-align: center;
-            border-top: 6px solid var(--border-color);
+            border-top: 8px solid var(--border-color);
             transition: all 0.3s ease;
+            border: 1px solid #7dd3fc;
+            border-top-width: 8px;
         }
 
         .alert-card.normal { border-top-color: var(--success-color); }
@@ -77,76 +84,88 @@
         .alert-card.danger { border-top-color: var(--danger-color); }
 
         .alert-card h2 {
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             color: var(--text-muted);
-            margin: 0 0 10px 0;
+            margin: 0 0 12px 0;
             text-transform: uppercase;
-            letter-spacing: 0.05em;
+            letter-spacing: 0.08em;
+            font-weight: 700;
         }
 
         .alert-card .main-value {
-            font-size: 3rem;
-            font-weight: 700;
-            margin: 10px 0;
+            font-size: 4rem;
+            font-weight: 800;
+            margin: 12px 0;
             color: var(--text-main);
+            letter-spacing: -0.03em;
         }
 
         .alert-card .sub-info {
-            font-size: 0.95rem;
+            font-size: 1rem;
             color: var(--text-muted);
-            margin-top: 15px;
-            border-top: 1px solid var(--border-color);
-            padding-top: 12px;
+            margin-top: 20px;
+            border-top: 1px solid #bae6fd;
+            padding-top: 16px;
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 40px;
+            font-weight: 600;
         }
 
         /* Tabella Storico */
         .table-container {
             background: var(--card-bg);
-            border-radius: 12px;
-            padding: 20px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.1), 0 8px 10px -6px rgba(2, 132, 199, 0.05);
             overflow-x: auto;
+            border: 1px solid rgba(2, 132, 199, 0.15);
         }
 
         .table-container h3 {
             margin-top: 0;
-            font-size: 1.1rem;
-            margin-bottom: 15px;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--text-main);
+            font-weight: 700;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
             text-align: center;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
         }
 
         th, td {
-            padding: 12px 10px;
+            padding: 14px 12px;
             border-bottom: 1px solid var(--border-color);
             text-align: center;
         }
 
         th {
-            background-color: #f1f5f9;
-            color: var(--text-muted);
-            font-weight: 600;
+            background-color: #f0f9ff;
+            color: #0369a1;
+            font-weight: 700;
             text-transform: uppercase;
-            font-size: 0.75rem;
+            font-size: 0.78rem;
             letter-spacing: 0.05em;
+        }
+
+        tbody tr:hover {
+            background-color: #f8fafc;
         }
 
         tbody tr td {
             font-weight: normal !important;
+            color: var(--text-main);
         }
 
         .loading {
             text-align: center;
             color: var(--text-muted);
-            padding: 20px;
+            padding: 25px;
+            font-weight: 500;
         }
     </style>
 </head>
@@ -163,9 +182,9 @@
         </div>
     </header>
 
-    <!-- Riquadro Centrale Allerta -->
+    <!-- Riquadro Centrale Allerta (con sfondo celeste chiaro) -->
     <div id="alertCard" class="alert-card normal">
-        <h2>DISTANZA DAL PIANO SABBIA<br><span style="font-size: 0.85rem; font-weight: normal; text-transform: none;">(Sensore Idrostatico)</span></h2>
+        <h2>DISTANZA DAL PIANO SABBIA<br><span style="font-size: 0.9rem; font-weight: normal; text-transform: none; color: var(--text-muted);">(Sensore Idrostatico)</span></h2>
         <div id="valoreDelta" class="main-value">-- cm</div>
         <div class="sub-info">
             <span id="rifSabbia">Rif.Imp. sabbia: 150 cm</span>
